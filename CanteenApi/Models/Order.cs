@@ -8,13 +8,13 @@ namespace Canteen.Models
         public int Id { get; set; }
 
         [Required]
-        public DateTime OrderDate { get; set; } = DateTime.UtcNow; // auto-generated
+        public DateTime OrderDate { get; set; } = DateTime.UtcNow;
 
         [MaxLength(30)]
         public string Status { get; set; } = "Pending"; // مثال: Pending, Completed, Cancelled
 
         [Range(0, double.MaxValue)]
-        public decimal TotalAmount { get; set; } // يحسب في الريبو/الخدمة عند الإنشاء
+        public decimal TotalAmount { get; set; }
 
 
 

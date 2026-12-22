@@ -110,7 +110,7 @@ namespace Canteen.Controllers
                 Email = x.Email,
                 Phone = x.Phone,
 
-                             //عملت انكلود
+                             // with the orders
                 totalspent = x.Orders.Sum(v => v.TotalAmount),
                 numoforders = x.Orders.Count()
 
