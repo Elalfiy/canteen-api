@@ -58,8 +58,8 @@ CREATE TABLE [MenuItemsOrder] (
 IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'Class', N'Email', N'FullName', N'Phone', N'Role') AND [object_id] = OBJECT_ID(N'[Customers]'))
     SET IDENTITY_INSERT [Customers] ON;
 INSERT INTO [Customers] ([Id], [Class], [Email], [FullName], [Phone], [Role])
-VALUES (1, 3, N'ahmed@student.com', N'Ahmed Ali', N'01098565437', N'Student'),
-(2, 2, N'sara@student.com', N'Sara Hassan', N'0159765434', N'Student');
+VALUES (1, 3, N'youssefelalfiy1@gmail.com', N'Youssef Elalfy', N'01000000000', N'Student'),
+(2, 2, N'student@test.com', N'Test Student', N'01000000001', N'Student');
 IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'Class', N'Email', N'FullName', N'Phone', N'Role') AND [object_id] = OBJECT_ID(N'[Customers]'))
     SET IDENTITY_INSERT [Customers] OFF;
 

@@ -1,4 +1,4 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 
 namespace Canteen.Models.Data
@@ -29,8 +29,8 @@ namespace Canteen.Models.Data
 
      
             modelBuilder.Entity<Customer>().HasData(
-                new Customer { Id = 1, FullName = "Ahmed Ali", Role = "Student", Class = 3, Email = "ahmed@student.com", Phone = "01098565437" },
-                new Customer { Id = 2, FullName = "Sara Hassan", Role = "Student", Class = 2, Email = "sara@student.com", Phone = "0159765434" }
+                new Customer { Id = 1, FullName = "Youssef Elalfy", Role = "Student", Class = 3, Email = "youssefelalfiy1@gmail.com", Phone = "01000000000" },
+                new Customer { Id = 2, FullName = "Test Student", Role = "Student", Class = 2, Email = "student@test.com", Phone = "01000000001" }
             );
 
           

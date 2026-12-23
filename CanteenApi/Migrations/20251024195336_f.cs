@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
@@ -118,8 +118,8 @@ namespace Canteen.Migrations
                 columns: new[] { "Id", "Class", "Email", "FullName", "Phone", "Role" },
                 values: new object[,]
                 {
-                    { 1, 3, "ahmed@student.com", "Ahmed Ali", "01098565437", "Student" },
-                    { 2, 2, "sara@student.com", "Sara Hassan", "0159765434", "Student" }
+                    { 1, 3, "youssefelalfiy1@gmail.com", "Youssef Elalfy", "01000000000", "Student" },
+                    { 2, 2, "student@test.com", "Test Student", "01000000001", "Student" }
                 });
 
             migrationBuilder.InsertData(
